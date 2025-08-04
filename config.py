@@ -1,5 +1,5 @@
 """
-Configuration management for the download manager
+Configuration management for the Osm Download Manager
 """
 
 import os
@@ -8,7 +8,7 @@ from pathlib import Path
 
 @dataclass
 class Config:
-    """Configuration class for download manager"""
+    """Configuration class for Osm Download Manager"""
     
     # Basic settings
     output_dir: str = "downloads/"
@@ -25,7 +25,7 @@ class Config:
     # Network settings
     chunk_size: int = 8192  # 8KB chunks
     timeout: int = 30  # 30 seconds timeout
-    user_agent: str = "DownloadManager/1.0"
+    user_agent: str = "OsmDownloadManager/1.0"
     
     # Progress settings
     progress_bar_width: int = 50

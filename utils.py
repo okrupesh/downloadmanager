@@ -1,5 +1,5 @@
 """
-Utility functions for the download manager
+Utility functions for the Osm Download Manager
 """
 
 import re

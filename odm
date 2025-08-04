@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-OK Download Manager (ODM) - Command-line entry point
+Osm Download Manager (ODM) - Command-line entry point
 """
 
 import sys

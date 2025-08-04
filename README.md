@@ -1,4 +1,4 @@
-# OK Download Manager (ODM)
+# Osm Download Manager (ODM)
 
 A powerful command-line download manager with multi-threading support and YouTube capabilities.
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-OK Download Manager (ODM) - Multi-threaded download manager with YouTube support
+Osm Download Manager (ODM) - Multi-threaded download manager with YouTube support
 """
 
 import argparse
@@ -25,7 +25,7 @@ def print_banner():
     """Print application banner"""
     banner = f"""
 {Fore.GREEN}╔══════════════════════════════════════════════════════════════╗
-║                   OK DOWNLOAD MANAGER v1.0                  ║
+║                   OSM DOWNLOAD MANAGER v1.0                 ║
 ║              Multi-threaded Downloads & YouTube             ║
 ╚══════════════════════════════════════════════════════════════╝{Style.RESET_ALL}
 """
